@@ -1,0 +1,146 @@
+---
+interface Props {
+	title: string;
+	src_pdf: string;
+	src_pic: string;
+}
+
+const { title, src_pdf, src_pic } = Astro.props;
+const slug = title.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '');
+---
+
+<article class="form-card">
+	<a href={`/form/${slug}`} class="form-link" aria-label={`View ${title} details`}>
+		<div class="form-image-container">
+			<img 
+				src={src_pic} 
+				alt={`${title} form preview`}
+				class="form-image"
+				loading="lazy"
+				width="200"
+				height="260"
+			/>
+			<div class="form-overlay">
+				<a 
+					href={`/form/${slug}`}
+					class="download-btn"
+					aria-label={`View ${title} details`}
+				>
+					<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+						<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+						<circle cx="12" cy="12" r="3"/>
+					</svg>
+					View Details
+				</a>
+			</div>
+		</div>
+		<div class="form-info">
+			<h3 class="form-title">{title}</h3>
+		</div>
+	</a>
+</article>
+
+<style>
+	.form-card {
+		background: #ffffff;
+		border-radius: 12px;
+		box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+		transition: transform 0.2s ease, box-shadow 0.2s ease;
+		overflow: hidden;
+		border: 1px solid #f0f0f0;
+	}
+
+	.form-card:hover {
+		transform: translateY(-5px);
+		box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+	}
+
+	.form-link {
+		text-decoration: none;
+		color: inherit;
+		display: block;
+	}
+
+	.form-image-container {
+		position: relative;
+		aspect-ratio: 3/4;
+		overflow: hidden;
+		background: #f8f9fa;
+	}
+
+	.form-image {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		transition: transform 0.3s ease;
+	}
+
+	.form-card:hover .form-image {
+		transform: scale(1.05);
+	}
+
+	.form-overlay {
+		position: absolute;
+		top: 0;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		background: rgba(0, 0, 0, 0.8);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		opacity: 0;
+		transition: opacity 0.3s ease;
+	}
+
+	.form-card:hover .form-overlay {
+		opacity: 1;
+	}
+
+	.download-btn {
+		background: #0066FF;
+		color: #ffffff;
+		text-decoration: none;
+		padding: 12px 24px;
+		border-radius: 8px;
+		font-weight: 600;
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		transition: background 0.2s ease;
+		border: 2px solid #0066FF;
+		cursor: pointer;
+	}
+
+	.download-btn:hover {
+		background: #0052CC;
+		border-color: #0052CC;
+	}
+
+	.form-info {
+		padding: 20px;
+	}
+
+	.form-title {
+		margin: 0 0 8px 0;
+		font-size: 16px;
+		font-weight: 600;
+		color: #000000;
+		line-height: 1.4;
+	}
+
+	@media (max-width: 768px) {
+		.form-info {
+			padding: 15px;
+		}
+
+		.form-title {
+			font-size: 15px;
+		}
+
+		.download-btn {
+			padding: 10px 20px;
+			font-size: 14px;
+		}
+	}
+</style>

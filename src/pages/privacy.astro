@@ -1,0 +1,236 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+const pageTitle = "Privacy Policy | FormPDF.dev";
+const pageDescription = "Privacy Policy for FormPDF.dev - Learn how we protect your privacy when downloading tax forms and government documents.";
+---
+
+<Layout title={pageTitle} description={pageDescription}>
+	<Header />
+	
+	<main class="legal-page">
+		<div class="container">
+			<div class="legal-content">
+				<h1>Privacy Policy</h1>
+				<p class="last-updated">Last updated: January 27, 2025</p>
+
+				<section>
+					<h2>Introduction</h2>
+					<p>
+						FormPDF.dev ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website and download forms.
+					</p>
+				</section>
+
+				<section>
+					<h2>Information We Collect</h2>
+					<h3>Information You Provide</h3>
+					<ul>
+						<li>Contact information when you reach out to us</li>
+						<li>Feedback or suggestions you submit</li>
+					</ul>
+
+					<h3>Automatically Collected Information</h3>
+					<ul>
+						<li>IP address and location data</li>
+						<li>Browser type and version</li>
+						<li>Pages visited and time spent on our site</li>
+						<li>Referring website information</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>How We Use Your Information</h2>
+					<p>We use the collected information to:</p>
+					<ul>
+						<li>Provide and maintain our service</li>
+						<li>Improve our website and user experience</li>
+						<li>Respond to your inquiries and support requests</li>
+						<li>Monitor and analyze usage patterns</li>
+						<li>Detect and prevent fraud or abuse</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>Information Sharing</h2>
+					<p>
+						We do not sell, trade, or rent your personal information to third parties. We may share information only in the following circumstances:
+					</p>
+					<ul>
+						<li>With your explicit consent</li>
+						<li>To comply with legal obligations</li>
+						<li>To protect our rights and safety</li>
+						<li>In connection with a business transfer</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>Data Security</h2>
+					<p>
+						We implement appropriate security measures to protect your information against unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the internet is 100% secure.
+					</p>
+				</section>
+
+				<section>
+					<h2>Cookies and Tracking</h2>
+					<p>
+						We may use cookies and similar tracking technologies to enhance your browsing experience. You can control cookie settings through your browser preferences.
+					</p>
+				</section>
+
+				<section>
+					<h2>Third-Party Links</h2>
+					<p>
+						Our website may contain links to third-party websites. We are not responsible for the privacy practices of these external sites. We encourage you to review their privacy policies.
+					</p>
+				</section>
+
+				<section>
+					<h2>Your Rights</h2>
+					<p>You have the right to:</p>
+					<ul>
+						<li>Access your personal information</li>
+						<li>Correct inaccurate information</li>
+						<li>Request deletion of your information</li>
+						<li>Object to processing of your information</li>
+						<li>Data portability</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>Children's Privacy</h2>
+					<p>
+						Our service is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you believe we have collected such information, please contact us immediately.
+					</p>
+				</section>
+
+				<section>
+					<h2>Changes to This Policy</h2>
+					<p>
+						We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the "Last updated" date.
+					</p>
+				</section>
+
+				<section>
+					<h2>Contact Us</h2>
+					<p>
+						If you have any questions about this Privacy Policy, please contact us at:
+					</p>
+					<p>
+						<strong>Email:</strong> privacy@formpdf.dev<br>
+						<strong>Website:</strong> <a href="/contact">Contact Form</a>
+					</p>
+				</section>
+			</div>
+		</div>
+	</main>
+
+	<Footer />
+</Layout>
+
+<style>
+	.container {
+		max-width: 800px;
+		margin: 0 auto;
+		padding: 0 20px;
+	}
+
+	.legal-page {
+		padding: 40px 0 80px 0;
+		min-height: 70vh;
+	}
+
+	.legal-content {
+		background: #ffffff;
+		padding: 40px;
+		border-radius: 12px;
+		box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+		border: 1px solid #f0f0f0;
+	}
+
+	.legal-content h1 {
+		font-size: 36px;
+		font-weight: 700;
+		color: #000000;
+		margin: 0 0 8px 0;
+		letter-spacing: -0.02em;
+	}
+
+	.last-updated {
+		color: #666666;
+		font-size: 14px;
+		margin: 0 0 40px 0;
+		font-style: italic;
+	}
+
+	.legal-content section {
+		margin-bottom: 32px;
+	}
+
+	.legal-content h2 {
+		font-size: 24px;
+		font-weight: 600;
+		color: #000000;
+		margin: 0 0 16px 0;
+		border-bottom: 2px solid #0066FF;
+		padding-bottom: 8px;
+	}
+
+	.legal-content h3 {
+		font-size: 18px;
+		font-weight: 600;
+		color: #000000;
+		margin: 24px 0 12px 0;
+	}
+
+	.legal-content p {
+		color: #333333;
+		line-height: 1.7;
+		margin: 0 0 16px 0;
+	}
+
+	.legal-content ul {
+		color: #333333;
+		line-height: 1.7;
+		margin: 0 0 16px 0;
+		padding-left: 24px;
+	}
+
+	.legal-content li {
+		margin-bottom: 8px;
+	}
+
+	.legal-content a {
+		color: #0066FF;
+		text-decoration: none;
+		transition: color 0.2s ease;
+	}
+
+	.legal-content a:hover {
+		color: #0052CC;
+		text-decoration: underline;
+	}
+
+	@media (max-width: 768px) {
+		.legal-page {
+			padding: 20px 0 60px 0;
+		}
+
+		.legal-content {
+			padding: 24px;
+		}
+
+		.legal-content h1 {
+			font-size: 28px;
+		}
+
+		.legal-content h2 {
+			font-size: 20px;
+		}
+
+		.legal-content h3 {
+			font-size: 16px;
+		}
+	}
+</style>
